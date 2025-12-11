@@ -1,0 +1,19 @@
+{
+  "name": "com.mrokk.geoanvildemo",
+  "author": "mrOkk",
+  "version": "0.0.1",
+  "displayName": "Geo Anvil (demo)",
+  "description": "Simple geometry editor",
+  "unity": "2020.3",
+  "dependencies": {
+  },
+  "keywords": [
+    "geometry",
+    "mesh",
+	"3d"
+  ],
+  "repository": {
+        "type": "git",
+        "url": "https://github.com/mrOkk/GeoAnvilDemo.git"
+  }
+}
